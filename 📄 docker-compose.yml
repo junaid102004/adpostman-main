@@ -1,0 +1,30 @@
+version: "3.8"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "9000:9000"
+    env_file:
+      - ./backend/.env
+    depends_on:
+      - mongo
+
+  admin:
+    build: ./admin-panel
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+  client:
+    build: ./client-app
+    ports:
+      - "3001:3000"
+    depends_on:
+      - backend
+
+  mongo:
+    image: mongo
+    ports:
+      - "27017:27017"

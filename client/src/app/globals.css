@@ -1,0 +1,446 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .custom-container {
+    width: 100% !important;
+
+    @screen lg {
+      max-width: 1166px !important;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thumb-gray-300::-webkit-scrollbar-thumb {
+    background-color: #D1D5DB;
+    border-radius: 9999px;
+  }
+
+  .scrollbar-track-transparent::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+/* >>> */
+
+  .rounded-tl-8 {
+    border-top-left-radius: 8px;
+  }
+  .rounded-bl-8 {
+    border-bottom-left-radius: 8px;
+  }
+  .rounded-br-full {
+    border-bottom-right-radius: 999px;
+  }
+  .rounded-tr-full {
+    border-top-right-radius: 999px;
+  }
+
+  
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    /* direction: rtl; */
+  }
+
+  /* .scrollbar-thin > div {
+    direction: ltr;
+  } */
+
+  
+}
+.flag {
+  font-size: 32px;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", "Twemoji", sans-serif;
+}
+.custom-dropdown select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: none;
+  cursor: pointer;
+}
+
+.custom-dropdown {
+  -webkit-appearance: none; /* For Chrome and Safari */
+  -moz-appearance: none; /* For Firefox */
+  appearance: none; /* For modern browsers */
+
+  /* Add custom styling to the dropdown */
+  /* background: url("/images/dropdownarrow.svg") no-repeat; */
+  background-size: 17px 9px; /* Adjust based on your SVG size */
+
+  /* Adjust the arrow position */
+  background-position: right 15px center;
+  cursor: pointer;
+ /* Make space for the custom arrow */
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Hide the default dropdown arrow in Internet Explorer */
+.custom-dropdown::-ms-expand {
+  display: none;
+}
+
+/* Feature-Business .................................. */
+.feature-business .swiper-wrapper {
+  align-items: center;
+}
+
+.feature-business .swiper-slide {
+  border: 1.02px solid #d4d4d4;
+  background-color: #ffff;
+  border-radius: 9px;
+  /* width: 25.9% !important; */
+  /* padding-top: 29px; */
+  /* padding-bottom: 29px; */
+}
+
+.feature-business .swiper-slide h4 {
+  display: none;
+}
+
+.feature-business .swiper-slide .service-box {
+  display: none;
+}
+.feature-business .swiper-slide .location-text {
+  display: none;
+}
+
+.feature-business .swiper-slide-active {
+  box-shadow: 0px 10px 23px 0px #0000001a;
+  box-shadow: 0px 261px 73px 0px #00000000;
+  box-shadow: 0px 8px 20px -5px #00000040;
+  box-shadow: 0px 1px 20px 3px #00000041;
+  /* width: 34.3% !important; */
+  /* padding-top: 65px;
+    padding-bottom: 60px; */
+}
+
+.feature-business .swiper-slide-active h4 {
+  display: table;
+}
+.feature-business .swiper-slide-active .service-box {
+  display: table;
+}
+.feature-business .swiper-slide-active .location-text {
+  display: flex;
+}
+
+@media screen and (min-width: 640px) {
+  .feature-business .swiper-slide {
+    width: 25.9% !important;
+  }
+  .feature-business .swiper-slide-active {
+    width: 34.3% !important;
+  }
+}
+
+@media screen and (min-width: 888px) {
+  .feature-business .swiper-slide {
+    padding-top: 29px;
+    padding-bottom: 29px;
+  }
+
+  .feature-business .swiper-slide-active {
+    padding-top: 65px;
+    padding-bottom: 60px;
+  }
+}
+/* swiper Dots ........................................ */
+.swiper-pagination {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: -10px !important;
+  padding: 0;
+}
+
+.swiper-pagination .swiper-pagination-bullet {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.swiper-pagination .swiper-pagination-bullet {
+  display: inline-block;
+  margin: 0 2.5px !important;
+  width: 7.3px !important;
+  height: 7.3px !important;
+  background-color: #c1bcbc;
+  border-radius: 50%;
+  color: transparent !important;
+  opacity: 1;
+  transition: background-color 0.3s;
+}
+
+.swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #ff8267;
+  width: 32px !important;
+  left: -5px;
+  transition: 500ms;
+  height: 8px;
+  border-radius: 50px;
+  color: transparent;
+}
+
+.testimonal {
+  background: url("/images/map.png") no-repeat center;
+  background-size: contain;
+}
+
+
+.testimonal .swiper {
+  overflow: visible;
+}
+
+.testimonal .swiper-pagination {
+  bottom: -100px !important;
+}
+
+/* .............................................................. */
+/* Feature-Ads  */
+.feature-ads .swiper-wrapper {
+  display: flex !important;
+  gap: 14px;
+  justify-content: center !important;
+}
+.feature-ads .mySwiper {
+  overflow: hidden !important;
+}
+.feature-ads .swiper-slide {
+  width: 100% !important;
+}
+
+.feature-ads .swiper-slide img {
+  width: 250px !important;
+}
+
+.aspect-16-9 {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; 
+}
+.aspect-16-9 img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+.bg-black-gradient {
+  background: linear-gradient(
+    173.9deg,
+    rgba(0, 0, 0, 0.7) 38.48%,
+    rgba(102, 102, 102, 0) 94.31%
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.top-33per {
+  top: 33%;
+  right: 1rem;
+}
+
+.loader.theme {
+  border-color: #ff8267;
+}
+@media screen and (max-width: 1023px) {
+  .feature-ads .swiper-wrapper {
+    gap: 10px;
+  }
+  .feature-ads .swiper-slide img {
+    width: 100% !important;
+  }
+}
+/* width */
+
+/* Global Scrollbar Styles for Body */
+::-webkit-scrollbar {
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 100% !important;
+  overflow: hidden !important;
+}
+
+/* Styling for the scrollbar track */
+::-webkit-scrollbar-track {
+  background: #e2e0e0;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+}
+
+/* Styling for the scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+  background: #C0C0C0;
+  border-radius: 20px;
+  overflow: hidden !important;
+  cursor: pointer;
+  height: 200px; /* Increase thumb height if necessary */
+}
+
+/* Thumb hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* Custom Scrollbar Styles for .scrollbar-thumb-subtheme */
+.scrollbar-thumb-subtheme::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thumb-subtheme::-webkit-scrollbar-thumb {
+  background-color: #3A4E5F;
+  border-radius: 10px;
+}
+
+.scrollbar-thumb-subtheme::-webkit-scrollbar-track {
+  background-color: #3A4E5F;
+}
+
+/* -------------- DROP DOWN -------------------- */
+@keyframes dropdown {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+.animate-dropdown {
+  animation: dropdown 0.3s ease-out;
+  transform-origin: top;
+}
+
+/* Google Language Dropdown Box */
+.goog-te-gadget-simple{
+  display: flex !important;
+}
+.VIpgJd-ZVi9od-xl07Ob-lTBxed{
+  display: flex !important;
+}
+/* 
+.scrollbar-thumb-subtheme {
+  scrollbar-color: #3A4E5F ;
+}
+
+.scrollbar-thumb-subtheme::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thumb-subtheme::-webkit-scrollbar-thumb {
+  background-color: #3A4E5F;
+  border-radius: 10px;
+}
+
+.scrollbar-thumb-subtheme::-webkit-scrollbar-track {
+  background-color: #3A4E5F;
+} */
+
+/* Hide scrollbar for all elements with the class 'scrollbar-hidden' */
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+.scrollbar-hidden {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+
+
+
+
+
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+@keyframes modalBackdropIn {
+  0% {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    backdrop-filter: blur(8px);
+  }
+}
+
+@keyframes modalBackdropOut {
+  0% {
+    opacity: 1;
+    backdrop-filter: blur(8px);
+  }
+  100% {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+}
+
+@keyframes modalDoorOpen {
+  0% {
+    transform: rotateX(-90deg) translateY(-100%) scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: rotateX(0) translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes modalDoorClose {
+  0% {
+    transform: rotateX(0) translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: rotateX(90deg) translateY(100%) scale(0.9);
+    opacity: 0;
+  }
+}
+
+@layer components {
+  .animate-modal-backdrop-in {
+    animation: modalBackdropIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-modal-backdrop-out {
+    animation: modalBackdropOut 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-modal-door-open {
+    animation: modalDoorOpen 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  .animate-modal-door-close {
+    animation: modalDoorClose 2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+}

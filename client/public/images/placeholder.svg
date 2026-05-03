@@ -1,0 +1,42 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  width="400"
+  height="300"
+  style="border-radius: 16px; background: linear-gradient(135deg, #f0f4ff, #e3ecf8);"
+>
+  <!-- Background Gradient -->
+  <defs>
+    <radialGradient id="backgroundGradient" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#dfe6f3" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#backgroundGradient)" />
+
+  <!-- Decorative Large Blobs -->
+  <path
+    d="M120,50 C180,20 230,80 290,40 C320,20 350,80 300,120 C260,160 180,150 150,190 C110,240 60,220 40,180 C10,120 60,80 120,50 Z"
+    fill="rgba(173, 216, 230, 0.4)"
+  />
+  <path
+    d="M260,200 C300,170 350,210 370,250 C390,290 340,310 300,290 C270,270 240,230 260,200 Z"
+    fill="rgba(255, 182, 193, 0.4)"
+  />
+
+  <!-- Central Icon -->
+  <g>
+    <circle cx="200" cy="140" r="80" fill="#ffffff" />
+    <path
+      d="M160 140 C180 110 220 110 240 140 C220 170 180 170 160 140 Z"
+      fill="rgba(100, 149, 237, 0.8)"
+    />
+    <circle cx="200" cy="140" r="15" fill="rgba(70, 130, 180, 0.9)" />
+  </g>
+
+  <!-- Floating Decorative Elements -->
+  <circle cx="50" cy="60" r="20" fill="rgba(255, 140, 0, 0.2)" />
+  <circle cx="360" cy="80" r="30" fill="rgba(60, 179, 113, 0.3)" />
+  <circle cx="70" cy="250" r="25" fill="rgba(238, 130, 238, 0.2)" />
+  <circle cx="340" cy="250" r="20" fill="rgba(65, 105, 225, 0.2)" />
+</svg>

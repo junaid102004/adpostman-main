@@ -1,0 +1,4 @@
+[0224/135550.302:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0224/135619.499:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0224/135634.284:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0224/135657.816:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
