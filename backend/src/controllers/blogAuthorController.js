@@ -1,7 +1,7 @@
 
 const BlogauthorModel = require('../models/Blogauthor');
 const { v4: uuidv4 } = require('uuid');
-const Storage = require('../helpers/Storage');
+const Storage = require('../helpers/storage.js');
 const mongoose = require('mongoose');
 
 exports.create = async (req, res) => {

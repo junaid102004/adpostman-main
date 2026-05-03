@@ -1,7 +1,7 @@
 const { Admin, User, Otp, PlanPurchase, Plan } = require("../models");
 const bcrypt = require('bcrypt');
 const { sendSms, generateOTP } = require("../helpers");
-const Storage = require('../helpers/Storage');
+const Storage = require('../helpers/storage.js');
 const { getCookiesConfig } = require("../helpers/formValidConfig");
 const AdminPermission = require("../models/AdminPermission");
 const jwt = require('jsonwebtoken');

@@ -1,6 +1,6 @@
 
 const Category = require('../models/Category');
-const Storage = require('../helpers/Storage');
+const Storage = require("../helpers/storage.js");
 
 exports.create = async (req, res) => {
     try {

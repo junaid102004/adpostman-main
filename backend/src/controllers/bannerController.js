@@ -1,7 +1,7 @@
 
 const { convertToSlug } = require('../helpers/string');
 const Banner = require('../models/Banner');
-const Storage = require('../helpers/Storage');
+const Storage = require('../helpers/storage.js');
 const { PageList, SectionList } = require('../models');
 
 exports.create = async (req, res) => {

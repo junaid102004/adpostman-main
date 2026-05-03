@@ -1,5 +1,5 @@
 const BusinesseModel = require("../models/Business");
-const Storage = require("../helpers/Storage");
+const Storage = require("../helpers/storage.js");
 const BusinessPreview = require("../models/BusinessPreview");
 const { getAdsOption } = require("../helpers/helper");
 const { convertToSlug, generateBusinessId } = require("../helpers/string");

@@ -4,7 +4,7 @@ const AdminPermissionModel = require('../models/AdminPermission');
 const bcrypt = require('bcrypt');
 const language = require('../languages/english');
 const mongodb = require('mongodb');
-const Storage = require('../helpers/Storage');
+const Storage = require('../helpers/storage.js');
 
 exports.create = async (req, res) => {
     try {

@@ -2,7 +2,8 @@
 const UserModel = require('../models/User');
 const bcrypt = require('bcrypt');
 const { v4: uuidv4 } = require('uuid');
-const Storage = require('../helpers/Storage');
+const Storage = require("../helpers/storage.js");
+
 
 const { getUserWithUnreadmsg } = require("../helpers/helper")
 

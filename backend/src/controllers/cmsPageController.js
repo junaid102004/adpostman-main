@@ -1,6 +1,6 @@
 const CmsPage = require('../models/CmsPage');
 const { v4: uuidv4 } = require('uuid');
-const Storage = require('../helpers/Storage');
+const Storage = require("../helpers/storage.js");
 const { pagedetail } = require('./PageSectionListController');
 
 

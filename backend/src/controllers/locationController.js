@@ -1,7 +1,7 @@
 const Country = require('../models/Country');
 const State = require('../models/State');
 const City = require('../models/City');
-const Storage = require('../helpers/Storage');
+const Storage = require("../helpers/storage.js");
 
 exports.country_json_list = async (req, res) => {
     try {

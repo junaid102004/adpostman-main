@@ -26,10 +26,15 @@ const FeatureAds = () => {
     loading: adsLoading,
     error: adsError,
     isActive: adsIsActive,
-  } = useFetchApiData<any>({ url: "advertisement-datatable?query&limit=10&is_feature=featured",  params: {userId: user?._id,} });
+  } = useFetchApiData<any>({
+    url: "advertisement-datatable?query&limit=10&is_feature=featured",
+    params: { userId: user?._id },
+  });
 
   const [featureAds, setFeatureAds] = useState<Ad[]>([]);
-  const [selectedAd, setSelectedAd] = useState<Ad | null>(adsData?.record?.[0] || null)
+  const [selectedAd, setSelectedAd] = useState<Ad | null>(
+    adsData?.record?.[0] || null,
+  );
 
   useEffect(() => {
     if (!adsLoading && adsData?.record?.length) {
@@ -37,16 +42,16 @@ const FeatureAds = () => {
       setSelectedAd(adsData.record[0]);
     }
   }, [adsLoading, adsData?.record]);
-  
-    console.log('Selected Ad:', selectedAd);
+
+  console.log("Selected Ad:", selectedAd);
 
   const prevRef = useRef(null);
   const nextRef = useRef(null);
   // console.log("FeatureAds Data:", adsData);
 
-// return(
-//   <h1>rtest</h1>
-// )
+  // return(
+  //   <h1>rtest</h1>
+  // )
   return (
     <div className="section-gap custom-container mx-auto  relative  ">
       <div className="heading-gap-bottom px-4 xl:px-0">
@@ -61,7 +66,7 @@ const FeatureAds = () => {
           Featured <span className="text-theme-orange"> Ads </span>
         </h3>
         <p className="subHeading-gap-top text-center sm:text-left font-medium text-[20px] text-[#898B96] font-lexend">
-          Lorem Ipsum is simply dummy text .
+          Lorem Ipsum is simply dummy text
         </p>
       </div>
 
@@ -95,22 +100,19 @@ const FeatureAds = () => {
                     href={`/ads/${selectedAd?._id}`}
                     passHref
                   >
-                    <img
-                      src={selectedAd.image[0]}
-                     
-                   
-                      alt="feature ads"
-                    />
+                    <img src={selectedAd.image[0]} alt="feature ads" />
                   </Link>
                   <div className="pb-4 lg:pb-5 pt-8 lg:pt-12 px-[20px] sm:px-[29px] flex flex-col justify-start items-start gap-3 lg:col-span-5">
                     <Link href={`/ads/${selectedAd?._id}`} passHref>
                       <h3 className="font-figtree text-theme line-clamp-2 tracking-[-1%] font-extrabold text-[18px] xs:text-[24px] sm:text-[28px] lg:text-2xl xl:text-[28px] min-h-[65px]">
-                      {selectedAd?.title}
+                        {selectedAd?.title}
                       </h3>
                     </Link>
                     <span className="mt-0.5 text-[12px] sm:text-[22.24px] text-theme bg-[#F2F4F8] min-w-[100px] max-w-[200px] sm:max-w-[228.62px] px-4 py-0.5 overflow-hidden text-ellipsis whitespace-nowrap text-center rounded-md">
-  {selectedAd?.advertisement_tag?.map((tag:any) => tag.name).join(", ")}
-</span>
+                      {selectedAd?.advertisement_tag
+                        ?.map((tag: any) => tag.name)
+                        .join(", ")}
+                    </span>
 
                     <div className="flex flex-col gap-3 mt-1.5">
                       <div className="flex items-center gap-[13px]">
@@ -130,8 +132,8 @@ const FeatureAds = () => {
                           </svg>
                         </span>
                         <p className="text-sm cxs:text-lg sm:text-[21.38px] text-[#6F6D6D]">
-                       
-                        {selectedAd?.city?.name}, {selectedAd?.state?.name}, {selectedAd?.country?.name}
+                          {selectedAd?.city?.name}, {selectedAd?.state?.name},{" "}
+                          {selectedAd?.country?.name}
                         </p>
                       </div>
                       <div className="flex items-center gap-[13px]">
@@ -160,12 +162,14 @@ const FeatureAds = () => {
                           </svg>
                         </span>
                         <p className="text-sm cxs:text-lg sm:text-[21.38px] text-[#6F6D6D]">
-                        {moment(selectedAd?.createdAt).fromNow()}
+                          {moment(selectedAd?.createdAt).fromNow()}
                         </p>
                       </div>
                     </div>
                     <h4 className="mt-4 font-medium text-[22px] sm:text-[26.26px] text-theme-orange">
-                      {selectedAd.pricing == 'range' ? `$ ${selectedAd.minPrice} - $ ${selectedAd.maxPrice}` :`$  ${selectedAd.price}`}
+                      {selectedAd.pricing == "range"
+                        ? `$ ${selectedAd.minPrice} - $ ${selectedAd.maxPrice}`
+                        : `$  ${selectedAd.price}`}
                       {selectedAd.price_type === 1 ? "(Fixed)" : "(Percentage)"}
                     </h4>
                   </div>
@@ -327,7 +331,10 @@ const FeatureAds = () => {
 
 export const AdsCard = ({ ad, index }: { ad: any; index: number }) => {
   return (
-    <div key={index} className="w-full cursor-pointer rounded-[7.88px] shadow-allside overflow-hidden relative bg-white z-40">
+    <div
+      key={index}
+      className="w-full cursor-pointer rounded-[7.88px] shadow-allside overflow-hidden relative bg-white z-40"
+    >
       <div className="relative rounded-[7.88px] overflow-hidden flex flex-col lg:flex-row gap-3 mx-auto">
         {/* "Featured" Tag */}
         <div className="absolute top-2 left-1.5 px-1.5 py-[2px] rounded-[1.2px] bg-[#FF8267CC] text-[#fff] text-[3.86px] font-medium z-50">
@@ -342,18 +349,16 @@ export const AdsCard = ({ ad, index }: { ad: any; index: number }) => {
           />
         </div>
         <div className="w-full lg:w-[40%] flex flex-col justify-start items-start pb-2 lg:pt-4 lg:pb-4 pl-2 lg:pl-0.5 pr-1 xl:pr-4">
-        <Link                     href={`/ads/${ad?._id}`}
- passHref>
-                      <h3 className="font-figtree text-theme line-clamp-2 tracking-[-1%] font-extrabold text-[10px] xs:text-[8px] sm:text-[12px]  min-h-[25px]">
-                      {ad?.title}
-                      </h3>
-                    </Link>
+          <Link href={`/ads/${ad?._id}`} passHref>
+            <h3 className="font-figtree text-theme line-clamp-2 tracking-[-1%] font-extrabold text-[10px] xs:text-[8px] sm:text-[12px]  min-h-[25px]">
+              {ad?.title}
+            </h3>
+          </Link>
           <h3 className="font-figtree text-[#2f3b45] tracking-[-1%] font-extrabold text-[10px] w-full whitespace-nowrap lg:whitespace-normal line-clamp-2 overflow-hidden text-ellipsis">
             {ad?.label}
           </h3>
           <div className="mt-1 mb-1 text-[7px] text-theme bg-[#F2F4F8] max-w-[100px] py-0.5 px-2 text-center rounded overflow-hidden text-ellipsis whitespace-nowrap">
-          {ad?.advertisement_tag?.map((tag:any) => tag.name).join(", ")}
-
+            {ad?.advertisement_tag?.map((tag: any) => tag.name).join(", ")}
           </div>
           <div className="flex flex-col gap-[5px] mt-1">
             <div className="flex items-center gap-[5px]">
@@ -369,13 +374,11 @@ export const AdsCard = ({ ad, index }: { ad: any; index: number }) => {
                   />
                 </svg>
               </span>
- <p className="text-[8px] xl:text-[7px] text-[#6F6D6D] line-clamp-1 overflow-hidden text-ellipsis">
-  {ad?.city?.name ?? "Unknown City"}, 
-  {ad?.state?.name ?? "Unknown State"}, 
-  {ad?.country?.name ?? "Unknown Country"}
-</p>
-
-
+              <p className="text-[8px] xl:text-[7px] text-[#6F6D6D] line-clamp-1 overflow-hidden text-ellipsis">
+                {ad?.city?.name ?? "Unknown City"},
+                {ad?.state?.name ?? "Unknown State"},
+                {ad?.country?.name ?? "Unknown Country"}
+              </p>
             </div>
             <div className="flex items-center gap-[5px]">
               <span className="w-[10px] h-[10px] flex items-center justify-center">
@@ -407,7 +410,10 @@ export const AdsCard = ({ ad, index }: { ad: any; index: number }) => {
             </div>
           </div>
           <h4 className="mt-2.5 font-medium text-[9px] xl:text-[8px] text-theme-orange ">
-          {ad.pricing == 'range' ? `$ ${ad.minPrice} - $ ${ad.maxPrice}` :`$  ${ad.price}`} {ad?.price_type === 1 ? "(Fixed)" : "(Percentage)"}
+            {ad.pricing == "range"
+              ? `$ ${ad.minPrice} - $ ${ad.maxPrice}`
+              : `$  ${ad.price}`}{" "}
+            {ad?.price_type === 1 ? "(Fixed)" : "(Percentage)"}
           </h4>
         </div>
       </div>
